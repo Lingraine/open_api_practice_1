@@ -10,7 +10,7 @@ from services import bank_assistant
 os.environ.setdefault("OPENAI_API_KEY", "test-key")
 
 
-from response_models.bank_response import BankResponse
+from response_models.models import BankResponse
 
 
 @pytest.fixture(autouse=True)

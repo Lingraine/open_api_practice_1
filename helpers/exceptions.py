@@ -8,3 +8,7 @@ class ServiceUnavailableError(BankAssistantError):
 
 class ConfigurationError(BankAssistantError):
     pass
+
+
+class TokenBudgetExceededError(BankAssistantError):
+    pass

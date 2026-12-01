@@ -4,7 +4,7 @@ import pytest
 from dotenv import load_dotenv
 from openai import OpenAI
 
-from response_models.bank_response import BankResponse
+from response_models.models import BankResponse
 
 load_dotenv()
 client = OpenAI()

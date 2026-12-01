@@ -4,7 +4,7 @@ from services.bank_assistant import ask_bank_assistant, SYSTEM_PROMPT
 
 
 
-from response_models.bank_response import BankResponse
+from response_models.models import BankResponse
 
 
 # Test 1. Successful response
