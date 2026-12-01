@@ -33,6 +33,14 @@ def ask_bank_assistant(question: str) -> BankResponse:
         max_output_tokens=500
     )
 
+    if response.status != "completed":
+        raise RuntimeError(
+            f"Unexpected response status: {response.status}"
+        )
+
+    if response.output_parsed is None:
+        raise RuntimeError("No structured response received")
+
     return response.output_parsed
 
 
